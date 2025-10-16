@@ -1,13 +1,12 @@
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAsymxDyB7MGZPGIs14GI_tcAWoJXI67j4",
-  authDomain: "smit-form-9fe75.firebaseapp.com",
-  projectId: "smit-form-9fe75",
-  storageBucket: "smit-form-9fe75.firebasestorage.app",
-  messagingSenderId: "400657496843",
-  appId: "1:400657496843:web:eecf36736e877e6c65c00e"
+  apiKey: "AIzaSyDummyKey1234567890abcdefghijklmnopq",
+  authDomain: "smit-dummy-project.firebaseapp.com",
+  projectId: "smit-dummy-project-12345",
+  storageBucket: "smit-dummy-project.appspot.com",
+  messagingSenderId: "123456789012",
+  appId: "1:123456789012:web:abcdef1234567890abcdef"
 };
-
 
 const app = firebase.initializeApp(firebaseConfig);
 const db = firebase.firestore();
